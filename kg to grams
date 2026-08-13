@@ -1,0 +1,9 @@
+#include<stdio.h> //header file
+void main() //function
+{
+    int kg,grams;
+    printf("Enter number in kg");
+    scanf("%d" ,&kg);
+    grams = kg*1000;
+    printf("%d kg = %d grams" ,kg,grams);
+}
